@@ -36,7 +36,7 @@ jobs:
       - name: Build Release APK (com.deeptr)
         run: |
           chmod +x gradlew
-          ./gradlew :app:assembleRelease --stacktrace
+          ./gradlew :app:assembleRelease -Pnetcap=bundle --stacktrace
 
       - name: Sign Release APK with fresh DeepTechTR Keystore
         run: |
