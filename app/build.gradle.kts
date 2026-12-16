@@ -191,9 +191,9 @@ android {
     signingConfigs {
         create("release") {
             storeFile = file("release.jks")
-            storePassword = "123456"
-            keyAlias = "antigem"
-            keyPassword = "123456"
+            storePassword = "DeepTechTR2026!"
+            keyAlias = "antigrav_deeptr"
+            keyPassword = "DeepTechTR2026!"
         }
     }
 
