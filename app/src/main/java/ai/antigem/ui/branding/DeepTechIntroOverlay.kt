@@ -103,7 +103,7 @@ fun DeepTechIntroOverlay(
                 Spacer(modifier = Modifier.height(24.dp))
 
                 Text(
-                    text = "ANTIGRAVITY",
+                    text = "ANTIGRAV",
                     color = Color(0xFFF8FAFC),
                     fontSize = 26.sp,
                     fontWeight = FontWeight.ExtraBold,
