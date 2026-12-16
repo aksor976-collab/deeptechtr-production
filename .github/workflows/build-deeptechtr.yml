@@ -1,4 +1,4 @@
-name: Build DeepTechTR Production APK
+name: Build Antigrav Release APK
 
 on:
   push:
@@ -33,13 +33,40 @@ jobs:
           git clone --depth 1 https://github.com/termux/TermuxAm.git termux-am
           git clone --depth 1 --branch v0.118.0 https://github.com/termux/termux-app.git termux-terminal-emulator
 
-      - name: Build Debug APK (arm64-v8a)
+      - name: Build Release APK (com.deeptr)
         run: |
           chmod +x gradlew
-          ./gradlew :app:assembleArm64Debug --stacktrace || ./gradlew :app:assembleDebug --stacktrace
+          ./gradlew :app:assembleRelease --stacktrace
 
-      - name: Upload DeepTechTR Production APK
+      - name: Sign Release APK with fresh DeepTechTR Keystore
+        run: |
+          keytool -genkeypair -v \
+            -keystore antigrav-deeptr.jks \
+            -keyalg RSA -keysize 2048 -validity 10000 \
+            -alias antigrav_deeptr \
+            -storepass DeepTechTR2026! -keypass DeepTechTR2026! \
+            -dname "CN=DeepTechTR Production, OU=Antigrav, O=DeepTechTR, L=Istanbul, C=TR"
+
+          BUILD_TOOLS=$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -n 1)
+          RAW_APK=$(find app/build/outputs/apk/release -name "*.apk" | head -n 1)
+          echo "Signing APK: $RAW_APK using $BUILD_TOOLS"
+
+          "$BUILD_TOOLS/zipalign" -p -f -v 4 "$RAW_APK" Antigrav-aligned.apk >/dev/null
+          "$BUILD_TOOLS/apksigner" sign \
+            --ks antigrav-deeptr.jks \
+            --ks-key-alias antigrav_deeptr \
+            --ks-pass pass:DeepTechTR2026! \
+            --key-pass pass:DeepTechTR2026! \
+            --v1-signing-enabled true \
+            --v2-signing-enabled true \
+            --v3-signing-enabled true \
+            --out Antigrav-com.deeptr-v1.0.0-signed.apk \
+            Antigrav-aligned.apk
+
+          "$BUILD_TOOLS/apksigner" verify --verbose Antigrav-com.deeptr-v1.0.0-signed.apk
+
+      - name: Upload Signed Antigrav APK
         uses: actions/upload-artifact@v4
         with:
-          name: DeepTechTR-Production-APK
-          path: app/build/outputs/apk/**/*.apk
+          name: Antigrav-Signed-APK
+          path: Antigrav-com.deeptr-v1.0.0-signed.apk
