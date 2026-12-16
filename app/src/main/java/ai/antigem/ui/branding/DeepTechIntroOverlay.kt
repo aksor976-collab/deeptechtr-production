@@ -79,8 +79,8 @@ fun DeepTechIntroOverlay(
                 .background(
                     Brush.radialGradient(
                         colors = listOf(
-                            Color(0xFF2B0609),
-                            Color(0xFF0A0C10)
+                            Color(0xFF0F1B3D),
+                            Color(0xFF070A12)
                         )
                     )
                 ),
@@ -92,7 +92,7 @@ fun DeepTechIntroOverlay(
             ) {
                 Image(
                     painter = painterResource(id = R.drawable.deeptechtr_logo),
-                    contentDescription = "DeepTechTR Logo",
+                    contentDescription = "Antigravity Logo",
                     modifier = Modifier
                         .size(116.dp)
                         .scale(logoScale.value)
@@ -103,7 +103,7 @@ fun DeepTechIntroOverlay(
                 Spacer(modifier = Modifier.height(24.dp))
 
                 Text(
-                    text = "DEEPTECHTR",
+                    text = "ANTIGRAVITY",
                     color = Color(0xFFF8FAFC),
                     fontSize = 26.sp,
                     fontWeight = FontWeight.ExtraBold,
@@ -114,9 +114,9 @@ fun DeepTechIntroOverlay(
                 Spacer(modifier = Modifier.height(6.dp))
 
                 Text(
-                    text = "PRODÜKSİYON",
-                    color = Color(0xFFE50914),
-                    fontSize = 13.sp,
+                    text = "DEEPTECHTR PRODÜKSİYON",
+                    color = Color(0xFF38BDF8),
+                    fontSize = 12.sp,
                     fontWeight = FontWeight.Bold,
                     letterSpacing = 7.sp,
                     modifier = Modifier.alpha(textAlpha.value)
