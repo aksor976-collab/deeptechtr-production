@@ -28,7 +28,9 @@ jobs:
         uses: gradle/actions/setup-gradle@v4
 
       - name: Build Debug APK (arm64-v8a)
-        run: ./gradlew :app:assembleArm64Debug --stacktrace || ./gradlew :app:assembleDebug --stacktrace
+        run: |
+          chmod +x gradlew
+          ./gradlew :app:assembleArm64Debug --stacktrace || ./gradlew :app:assembleDebug --stacktrace
 
       - name: Upload DeepTechTR Production APK
         uses: actions/upload-artifact@v4
