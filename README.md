@@ -1,29 +1,27 @@
 <div align="center">
 
-<img src="docs/readme/icon.svg" alt="AntiGem app icon" width="112">
+<img src="app/src/main/res/drawable/deeptechtr_logo.png" alt="Antigravity app icon" width="112">
 
-# AntiGem
+# Antigravity
 
-*A gem that defies gravity. A full coding environment, light enough to carry in your pocket.*
+*A full AI coding environment by DeepTechTR Production, light enough to carry in your pocket.*
 
 **An AI coding workspace for Android: Antigravity, Claude Code, OpenCode, Codex and DeepSeek Harness agents, a real Linux terminal, a code editor and a browser the agent can control, all in one app.**
 
 [![Kotlin](https://img.shields.io/badge/Kotlin-Jetpack%20Compose-7F52FF?style=flat-square&logo=kotlin&logoColor=white)](https://developer.android.com/jetpack/compose)
 [![Go](https://img.shields.io/badge/Bridge-Go-00ADD8?style=flat-square&logo=go&logoColor=white)](https://go.dev)
 [![License](https://img.shields.io/badge/License-GPLv3-blue?style=flat-square)](LICENSE)
-[![Releases](https://img.shields.io/github/v/release/antigem/antigem?style=flat-square&label=Download)](https://github.com/antigem/antigem/releases)
+[![Version](https://img.shields.io/badge/Version-1.0.0-00B4D8?style=flat-square)](version.json)
 
-[Download](https://github.com/antigem/antigem/releases) · [Website](https://antigem.github.io/) · [Docs & guides](https://antigem.github.io/docs/) · [Changelog](CHANGELOG.md) · [AntiGem for PC](https://github.com/antigem/antigem_for_pc) · [Plugin SDK](extension_docs/README.md) · [Discord](https://discord.gg/pJvvTDTc6G) · [WhatsApp community](https://chat.whatsapp.com/IGQX8q9zSVV0RarG70sclV) · [Donate](https://buymemomo.com/antigem)
-
-<br>
-
-[![Join the AntiGem Discord](https://img.shields.io/badge/Join%20the%20AntiGem%20Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/pJvvTDTc6G)
-
-**Get help, share what you build, request features and hear about new releases first.**
+[Changelog](CHANGELOG.md) · [Plugin SDK](extension_docs/README.md) · [Donate (Buy Me a Coffee)](https://buymeacoffee.com/yigitbaba9r)
 
 <br>
 
-<img src="docs/readme/hero.webp" alt="AntiGem on a phone: code editor, live browser preview, Claude Code chat, Linux terminal and model picker" width="100%">
+[![Support DeepTechTR Production](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-DeepTechTR-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/yigitbaba9r)
+
+<br>
+
+<img src="docs/readme/hero.webp" alt="Antigravity on a phone: code editor, live browser preview, Claude Code chat, Linux terminal and model picker" width="100%">
 
 </div>
 
