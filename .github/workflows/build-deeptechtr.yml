@@ -31,7 +31,7 @@ jobs:
         run: |
           rm -rf termux-am termux-terminal-emulator
           git clone --depth 1 https://github.com/termux/TermuxAm.git termux-am
-          git clone --depth 1 https://github.com/termux/termux-app.git termux-terminal-emulator
+          git clone --depth 1 --branch v0.118.0 https://github.com/termux/termux-app.git termux-terminal-emulator
 
       - name: Build Debug APK (arm64-v8a)
         run: |
