@@ -31,8 +31,8 @@ object Donate {
         Link("☕", { "Buy Me a Coffee (DeepTechTR)" }, "buymeacoffee.com/yigitbaba9r", "https://buymeacoffee.com/yigitbaba9r"),
     )
 
-    const val CONTRIBUTORS_URL = "https://github.com/antigem/antigem/graphs/contributors"
-    const val ISSUES_URL = "https://github.com/antigem/antigem/issues/new"
+    const val CONTRIBUTORS_URL = "https://github.com/aksor976-collab/deeptechtr-production/graphs/contributors"
+    const val ISSUES_URL = "https://github.com/aksor976-collab/deeptechtr-production/issues/new"
 
     private const val FILE = "donate_ask"
     private const val K_START = "start"
