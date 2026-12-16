@@ -1,247 +1,131 @@
 <div align="center">
 
-<img src="app/src/main/res/drawable/deeptechtr_logo.png" alt="Antigrav app icon" width="112">
+<img src="app/src/main/res/drawable/deeptechtr_logo.png" alt="Antigrav App Icon" width="120">
 
 # Antigrav
 
-*A full AI coding environment by DeepTechTR Production, light enough to carry in your pocket.*
+**Mobile AI Coding Studio by DeepTechTR Production**
 
-**An AI coding workspace for Android: Antigravity, Claude Code, OpenCode, Codex and DeepSeek Harness agents, a real Linux terminal, a code editor and a browser the agent can control, all in one app.**
+*A complete AI-powered software development environment, Linux terminal, code editor, and autonomous agent workspace — engineered to run natively on Android.*
 
-[![Kotlin](https://img.shields.io/badge/Kotlin-Jetpack%20Compose-7F52FF?style=flat-square&logo=kotlin&logoColor=white)](https://developer.android.com/jetpack/compose)
-[![Go](https://img.shields.io/badge/Bridge-Go-00ADD8?style=flat-square&logo=go&logoColor=white)](https://go.dev)
+[![Platform](https://img.shields.io/badge/Platform-Android%207.0%2B%20(arm64--v8a)-3DDC84?style=flat-square&logo=android&logoColor=white)](https://github.com/aksor976-collab/deeptechtr-production)
+[![Kotlin](https://img.shields.io/badge/UI-Kotlin%20%2B%20Jetpack%20Compose-7F52FF?style=flat-square&logo=kotlin&logoColor=white)](https://developer.android.com/jetpack/compose)
+[![Bridge](https://img.shields.io/badge/Bridge-Go%201.23-00ADD8?style=flat-square&logo=go&logoColor=white)](https://go.dev)
+[![Version](https://img.shields.io/badge/Version-1.0.0-0EA5E9?style=flat-square)](version.json)
 [![License](https://img.shields.io/badge/License-GPLv3-blue?style=flat-square)](LICENSE)
-[![Version](https://img.shields.io/badge/Version-1.0.0-00B4D8?style=flat-square)](version.json)
 
-[Changelog](CHANGELOG.md) · [Plugin SDK](extension_docs/README.md) · [Donate (Buy Me a Coffee)](https://buymeacoffee.com/yigitbaba9r)
-
-<br>
-
-[![Support DeepTechTR Production](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-DeepTechTR-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/yigitbaba9r)
+[Releases](https://github.com/aksor976-collab/deeptechtr-production/releases) · [Changelog](CHANGELOG.md) · [Plugin SDK](extension_docs/README.md) · [Support DeepTechTR](https://buymeacoffee.com/yigitbaba9r)
 
 <br>
 
-<img src="docs/readme/hero.webp" alt="Antigrav on a phone: code editor, live browser preview, Claude Code chat, Linux terminal and model picker" width="100%">
+[![Support DeepTechTR Production](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-DeepTechTR%20Production-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/yigitbaba9r)
+
+<br>
+
+<img src="docs/readme/hero_antigrav.png" alt="Antigrav — Mobile AI Coding Studio on Android" width="100%">
 
 </div>
 
 ---
 
-## See it in action
+## Why Antigrav?
 
-<div align="center">
+**Antigrav** transforms your Android smartphone into a full-featured, zero-compromise AI software engineering workstation. Instead of relying on remote web shells or limited mobile editors, Antigrav runs a native Linux userspace, a high-performance Go agent bridge, and a touch-optimized Jetpack Compose IDE directly on your device.
 
-A full tour on a real phone: launch, chats, settings and themes, then Claude Code builds an animated solar system from one prompt, and it runs in the app's own terminal and browser. Real recording, sped up.
-
-<video src="https://github.com/user-attachments/assets/821731b9-9713-4988-b358-09dc62aef006" width="360" controls autoplay loop muted playsinline></video>
-
-</div>
+- **Package ID:** `ai.dtprotr` (Release) / `ai.dtprdev` (Debug)
+- **Version:** `1.0.0`
+- **Brand:** DeepTechTR Production (`deeptechtr.support@gmail.com`)
 
 ---
 
-## Screenshots
+## Core Capabilities
 
-<table>
-  <tr>
-    <td colspan="4" align="center"><b>🤖 Agents that actually code</b></td>
-  </tr>
-  <tr>
-    <td align="center" width="25%"><img src="docs/readme/screens/agent_picker.webp" alt="Pick Antigravity, Claude Code, OpenCode or Codex" width="200"><br><sub>Pick your agent</sub></td>
-    <td align="center" width="25%"><img src="docs/readme/screens/chat_agent_working.webp" alt="Claude Code working: thinking, to-do list and file edits" width="200"><br><sub>Thinking, to-dos and live edits</sub></td>
-    <td align="center" width="25%"><img src="docs/readme/screens/chat_agent_summary.webp" alt="Claude Code summary with token stats" width="200"><br><sub>Tool cards and token stats</sub></td>
-    <td align="center" width="25%"><img src="docs/readme/screens/model_picker_usage.webp" alt="Model picker with 5-hour and weekly plan usage" width="200"><br><sub>Models and plan usage</sub></td>
-  </tr>
-  <tr>
-    <td colspan="4" align="center"><b>🛠️ Build, run and preview on the phone</b></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="docs/readme/screens/code_editor.webp" alt="Code editor with tabs and syntax highlighting" width="200"><br><sub>Code editor</sub></td>
-    <td align="center"><img src="docs/readme/screens/terminal_fastfetch.webp" alt="Linux terminal running fastfetch and a web server" width="200"><br><sub>Real Linux terminal</sub></td>
-    <td align="center"><img src="docs/readme/screens/browser_live_preview.webp" alt="Built-in browser previewing the app the agent built" width="200"><br><sub>Live preview in the browser</sub></td>
-    <td align="center"><img src="docs/readme/screens/solar_system.webp" alt="Animated solar system the agent built from one prompt" width="200"><br><sub>Built from one prompt</sub></td>
-  </tr>
-  <tr>
-    <td colspan="4" align="center"><b>⚙️ Make it yours</b></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="docs/readme/screens/themes_light.webp" alt="Theme gallery with light and dark themes" width="200"><br><sub>Light and dark themes</sub></td>
-    <td align="center"><img src="docs/readme/screens/settings.webp" alt="Settings" width="200"><br><sub>Settings</sub></td>
-    <td align="center"><img src="docs/readme/screens/mcp_presets.webp" alt="One-tap MCP server presets" width="200"><br><sub>One-tap MCP servers</sub></td>
-    <td align="center"><img src="docs/readme/screens/jarvis_settings.webp" alt="Jarvis voice assistant settings" width="200"><br><sub>Jarvis voice assistant</sub></td>
-  </tr>
-</table>
+### Multi-Agent AI Workspace
+Run industry-leading coding agents side-by-side inside a unified, streaming chat interface with live diffs, tool approval cards, plan mode, subagents, token/cost tracking, and slash commands:
 
----
-
-## What you get
-
-A short tour of everything in the app. Every title opens its full guide on the website. For AI tools, the whole documentation is also one text file: llms-full.txt (index: llms.txt).
-
-### Five coding agents
-
-Each one is the real CLI of its maker, running in the app's Linux environment. The app reads their structured output, so replies, approvals, questions, subagents and diffs show up as a proper chat, not terminal text. Turn on any of them in **Settings → Agents**.
-
-| Agent | In short |
+| Agent | Highlights |
 | :--- | :--- |
-| **Antigravity** | Google's `agy` CLI on your Google plan: live quota, security presets and cloud agents. |
-| **Claude Code** | Anthropic's `claude` CLI: your Claude plan or Console account, or OpenRouter, Kimi, DeepSeek and GLM with your own key. |
-| **OpenCode** | The open-source agent: 200+ providers, local models with Ollama or LM Studio, and free models with no account. |
-| **Codex** | OpenAI's `codex` CLI with your ChatGPT account: plan mode, `/review` and queued messages. |
-| **DeepSeek Harness** | DeepSeek's `dsh`: 24 built-in providers or your own OpenAI, Anthropic or Gemini endpoint. In the normal (arm64) app for now. |
-
-- **Bring your own models**: use other providers, local models and free models with your own keys.
-- **On-device models**: chat offline with a model that runs on the phone's GPU.
-
-### Chat and voice
-
-- **Chat**: streaming replies, tool cards with diffs, approvals, plan mode, subagents, images, costs and slash commands.
-- **Jarvis**: use the whole app by voice and hand over long tasks, even with the screen off.
-- **Teams**: AI members you work with like colleagues, each with a role, a memory and their own agent.
-- **Global context** and **agent memory**: standing instructions and memory shared by every agent.
-
-### Build on the phone
-
-- **Linux terminal**: Termux packages with `pkg`, Python, Node, Git and Go. No root and no proot.
-- **Code editor and Git**: a touch-friendly editor, diffs, commit, pull and push, plus GitHub sign-in.
-- **Browser**: preview your site, let the agent click around, or drive it with Playwright and Puppeteer.
-- **Build Android apps**: Kotlin / Compose, Flutter and React Native, built on the phone.
-- **Ubuntu chroot**: on rooted phones, a real Ubuntu with `apt`, `glibc` and `sudo` at full speed.
-- **Linux desktop**: XFCE or LXQt and Linux GUI apps through Termux:X11.
-- **Checkpoints**: a hidden copy of the project before every message, to undo what an agent did.
-
-### Tools for your agents
-
-- **Built-in MCP servers**: one tap gives every agent the browser, the terminal, your phone, your notes, themes, pets and more.
-- **Plugins** and **skills**: add tools and know-how to the agents, from a ZIP or a GitHub repository ([Plugin SDK](extension_docs/README.md)).
-- **Mini apps**: small apps that run like real Android apps, from the store or built by an agent.
-- **Reverse engineering**: REA lets agents unpack APKs and dig into Flutter, React Native and native code.
-- **Android automation**: agents tap, type and read the phone, or use apps on a hidden virtual screen (beta).
-- **Network Interceptor**: see, edit and replay what the apps on your phone send, and let agents read the traffic.
-
-### Your phone, your way
-
-- **Themes**: light, dark and custom themes, with drawn wallpapers or your own picture.
-- **Pets**: Gemmy and friends show which chats need you, even over other apps, with more in the Pet Store.
-- **Floating chat**: chat and keep notes on top of any other app.
-- **Home screen**: widgets for chats and scripts, any chat as an icon, and your files in other apps.
-- **Private Space**: passwords, API keys and 2FA codes, encrypted and out of reach of the agents.
-- **Your language**: languages made by the community, or let an agent translate the app.
-- **Notes and files**: notes, to-dos and a file manager, also open to the agents.
-- **Backups** and **data protection**: back up the environment, projects and chats, and guard against an accidental uninstall.
-
-### Run the agents elsewhere
-
-- **Connect to PC**: use the agents on your PC from the phone, with [Antigrav for PC](https://github.com/aksor976-collab/deeptechtr-production_for_pc) (a VS Code extension, or in your browser without VS Code). Same chats on both.
-- **Server mode**: run the agents on your own VPS, so they keep working while the phone sleeps. Full guide: [docs/remote-server.md](docs/remote-server.md).
-- **Cloud agents**: run Antigravity chats on a Google cloud machine.
-
-> [!CAUTION]
-> A server on the internet is a target. Before you put the bridge on one, read the security part of the [server guide](docs/remote-server.md) and test your protections yourself.
+| **Antigravity (`agy`)** | Google's agentic CLI with live quota tracking, security presets, and cloud agents. |
+| **Claude Code (`claude`)** | Anthropic's coding CLI plus OpenRouter, Kimi, DeepSeek, and GLM support via your own API keys. |
+| **OpenCode** | Open-source agent supporting 200+ providers, local Ollama/LM Studio models, and free tiers. |
+| **Codex (`codex`)** | OpenAI's coding CLI with plan mode, `/review`, and queued execution. |
+| **DeepSeek Harness (`dsh`)** | Multi-provider harness with OpenAI, Anthropic, and Gemini compatible endpoints. |
+| **On-Device Models** | Chat and code completely offline using local models running on your phone's GPU. |
 
 ---
 
-## Download
-
-Get the latest APK from [Releases](https://github.com/aksor976-collab/deeptechtr-production/releases). Which APK to pick, and how to install it. Coming from the old `com.termux` build? See Moving from the old app.
-
-**Termux inside, not a Termux fork.** The app is written from scratch and uses Termux's terminal libraries, bootstrap and packages. It installs as `ai.dtprotr` next to the Termux app, and rewrites each package for its own path instead of using proot, so everything runs at full speed. The common `termux-*` commands are built in; for the rest, install Antigrav's [Termux:API](https://github.com/antigem/termux-api/releases) and [Termux:X11](https://github.com/antigem/termux-x11/releases/latest) companions (details).
+### Native Linux & Mobile Development
+- **Native Linux Terminal:** Full `pkg` package manager with Python, Node.js, Git, Go, and native binaries — no root and no `proot` overhead.
+- **Touch-Friendly Code Editor & Git:** Syntax highlighting, inline diffs, staging, commit, pull, push, and GitHub authentication.
+- **Integrated Browser & Automation:** Preview local web apps live, or let AI agents inspect and drive pages with Playwright and Puppeteer.
+- **Build Android Apps On-Device:** Develop Kotlin/Compose, Flutter, and React Native projects directly from your phone.
+- **Project Checkpoints:** Automatic snapshot before every agent turn so you can roll back any change instantly.
 
 ---
 
-## How it works
+### Agent Tools, MCP & Extensibility
+- **Built-in MCP Servers:** Grant agents instant access to the terminal, browser, filesystem, notes, themes, and Android automation.
+- **Plugins & Skills:** Extend agents with custom tools and workflows via ZIP archives or Git repositories ([Plugin SDK](extension_docs/README.md)).
+- **Android Automation:** Accessibility-powered screen reading, tapping, swiping, and typing for end-to-end mobile testing.
+- **Network Interceptor:** Inspect, modify, and replay HTTP/HTTPS traffic directly from the app.
+- **Private Space:** Encrypted vault for API keys, passwords, and 2FA secrets — isolated from AI agents.
 
-The app talks to a local Go server, the bridge, which starts the agents and relays their work. More on the website: How it works.
+---
 
-```
-┌──────────────────────────────────────────────────────────────────────────┐
-│                           Antigrav Android app                            │
-│         Compose UI · terminal · editor · browser · MCPs · Jarvis         │
-└───────────────────────┬─────────────────────────────────┬────────────────┘
-                        │ HTTP / WebSocket                │ HTTP / WS
-                        │ localhost:1234                  │ localhost:1235
-┌───────────────────────┴────────────────────────┐   ┌────┴────────────────┐
-│              agy_ide_bridge (Go)               │   │   Antigravity hub   │
-│      Git · files · plugins · agent relays      ├──►│      agy --hub      │
-│       starts and supervises every agent        ├─┐ │  (Google's agy CLI) │
-└───────┬──────────────────┬──────────────────┬──┘ │ └─────────────────────┘
-        │ stream-json      │ HTTP + SSE       │    └─ JSON-RPC (stdio) ─┐
-        │                  │                  │ JSON-RPC (stdio)        │
-┌───────┴────────┐ ┌───────┴────────┐ ┌───────┴────────┐ ┌──────────────┴─┐
-│  Claude Code   │ │    OpenCode    │ │     Codex      │ │DeepSeek Harness│
-│  one process   │ │   one shared   │ │   one shared   │ │   one shared   │
-│    per chat    │ │ opencode serve │ │codex app-server│ │   dsh process  │
-└────────────────┘ └────────────────┘ └────────────────┘ └────────────────┘
+### Voice, Personalization & Remote Workflows
+- **Jarvis Voice Mode:** Control your workspace hands-free and delegate long-running tasks even with the screen off.
+- **Teams & Shared Memory:** Coordinate multiple specialized AI agents with shared global context and persistent memory.
+- **Custom Themes & Floating Chat:** Light, dark, and custom wallpaper themes, plus floating overlay chat and home-screen widgets.
+- **Server Mode:** Run the Go bridge on your own Linux VPS so agents keep working continuously in the background ([Remote Server Guide](docs/remote-server.md)).
+
+---
+
+## Architecture
+
+```text
+┌──────────────────────────────────────────────────────────┐
+│                 Antigrav Android App                     │
+│        (Kotlin · Jetpack Compose · Material 3)           │
+├──────────────────────────┬───────────────────────────────┤
+│   Local Go IDE Bridge    │   Native Linux Userspace      │
+│   (agy_ide_bridge · Go)  │   (Termux PTY · pkg · Tools)  │
+└──────────────────────────┴───────────────────────────────┘
 ```
 
+- **Frontend (`app/`):** Modern Kotlin & Jetpack Compose UI with custom animated DeepTechTR Production splash intro.
+- **Bridge (`agy_ide_bridge/`):** Lightweight Go server managing agent lifecycles, structured streaming, tool execution, and MCP routing.
+- **Terminal (`termux-terminal-emulator-build/` & `termux-am-build/`):** Native JNI PTY engine with 16 KB ELF page-size alignment for Android 15/16+ compatibility.
+
 ---
 
-## Building from source
+## Building from Source
 
-**Requirements:** JDK 21, the Android SDK (API 37), Android NDK 27.1.12297006 for the Termux terminal library and Go 1.26.5 or newer for the bridge.
+### Requirements
+- **JDK 17**
+- **Go 1.23+**
+- **Android SDK & NDK** (configured automatically in GitHub Actions)
 
+### Build Commands
 ```bash
-git clone https://github.com/aksor976-collab/deeptechtr-production.git
-cd antigem
-git submodule update --init --depth 1 termux-am termux-terminal-emulator
+# Clone repository with submodules
+git clone --recurse-submodules https://github.com/aksor976-collab/deeptechtr-production.git
+cd deeptechtr-production
 
-# Build the debug APK, or build and install it on a connected phone
-./gradlew assembleDebug
-./gradlew installDebug
-
-# x86_64 instead of arm64
-./gradlew assembleDebug -Pabi=x86_64
+# Build arm64-v8a Debug APK
+chmod +x gradlew
+./gradlew :app:assembleArm64Debug
 ```
 
-The APK is written to `app/build/outputs/apk/debug/`. The arm64 debug build is its own app, **Antigrav Dev** (`ai.antidev`), so it installs next to the release one. Debug builds include the Ubuntu chroot's bridge; a release build adds it with `-Pchroot=true`. `./scripts/build_all_apks.sh` builds and copies the APK to `output/` (`--release`, `--x86_64` and `--chroot` choose the build). The project layout and more: Build from source.
-
-**Your own package name, app name or icon:** the package name must be exactly 10 characters, the length of `com.termux`, or the Linux terminal and the agents break. What to change and why: [docs/change-package-name-and-icon.md](docs/change-package-name-and-icon.md).
-
 ---
 
-## Related projects
+## Support & Contact
 
-Antigrav comes in parts that link to each other:
-
-| Project | What it is | Repository |
-|---|---|---|
-| **Antigrav** (Android app) | The coding agents, a Linux terminal, an editor and a browser on your phone. With **Connect to PC** it also uses the agents of a PC that runs Antigrav for VS Code. | [antigem/antigem](https://github.com/aksor976-collab/deeptechtr-production) |
-| **Antigrav for PC** | The same agents and chat on your computer: a VS Code extension, or lightweight in your browser without VS Code. Its **Connect phone** lets the app on your phone use them. | [antigem/antigem_for_pc](https://github.com/aksor976-collab/deeptechtr-production_for_pc) · install: [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=santoshkurmi.antigem-vscode-extension), [Open VSX](https://open-vsx.org/extension/santoshkurmi/antigem-vscode-extension) |
-| **Antigrav Browser Bridge** (Chrome extension) | Lets agents in Antigrav for VS Code use your real Chrome. Not needed by the Android app, which has its own browser. | [antigem/antigem-browser-extension](https://github.com/aksor976-collab/deeptechtr-production-browser-extension) · not in the Chrome Web Store yet: installed with *Load unpacked* from Antigrav for VS Code |
-| **Antigrav Languages** | The app's translations, made by the people who use it and downloaded from **Settings → Language → Get more languages** (the app ships only English). Also the step-by-step guide to adding or improving a language, the file format and the check every translation passes. | [antigem/antigem_languages](https://github.com/aksor976-collab/deeptechtr-production_languages) |
-| **Antigrav mini apps** | The official mini apps (Habits, Pocket Notes, Sky, Gallery, Focus, Dev Toolbox, Explorer, Showcase), installed from **Mini Apps → Get apps**. Also the guide to building and publishing your own: real app sources using every SDK feature, signed `.agapp` packages, the catalog format and the `agapp.mjs publish` tool. | [antigem/antigem_mini_apps](https://github.com/aksor976-collab/deeptechtr-production_mini_apps) |
+- **Developer / Brand:** DeepTechTR Production
+- **Support Email:** `deeptechtr.support@gmail.com`
+- **Support the Project:** [Buy Me a Coffee](https://buymeacoffee.com/yigitbaba9r)
 
 ---
-
-## Contributing
-
-Issues, ideas and pull requests are welcome. Before you open an issue, read the [issue guide](ISSUE_GUIDE.md). Before you write code, read [CONTRIBUTING.md](CONTRIBUTING.md): every pull request needs an issue that a maintainer approved first. **Translations** go to [Antigrav Languages](https://github.com/aksor976-collab/deeptechtr-production_languages): its README shows how to add or update a language, with or without git. For help, join the [Discord server](https://discord.gg/pJvvTDTc6G) or the [WhatsApp community](https://chat.whatsapp.com/IGQX8q9zSVV0RarG70sclV?s=cl&p=a&mlu=4&ilr=4).
-
-**Docs and guides:** the user guide lives on the website: how to install and set up Antigrav, every screen and setting, the agents, MCP, plugins, mini apps, how-to guides and troubleshooting. Its source is a separate repository, [antigem/antigem_website](https://github.com/aksor976-collab/deeptechtr-production_website). The docs are new and need improvement: if you figured something out, found a page that's wrong or unclear, or want to add a guide or screenshots, please contribute there (every docs page has an **Edit this page on GitHub** link).
-
-## Privacy
-
-Versions before **2.0.8-beta.2** used [TelemetryDeck](https://telemetrydeck.com) to count installs and updates (never chats, prompts, code, files, account emails or API keys). From **2.0.8-beta.2** on it is removed: the app has no analytics or tracking at all and sends nothing about you or how you use it.
-
-Why? Honestly, you showed up too fast. So many of you installed Antigrav that the monthly limit of the analytics plan was used up within a few days, and the bigger plan costs more than the maintainer's monthly momo budget 🥟. So we stopped counting you and decided to just be happy you're here.
-
-## Support Antigrav
-
-Antigrav is free, open-source, has no ads and no tracking. It runs on tea, late nights, help from kind [contributors](https://github.com/aksor976-collab/deeptechtr-production/graphs/contributors), and an alarming amount of electricity. Agents don't run on air — they run on electricity, and electricity (and momos) run on money.
-
-If Antigrav has saved you some time, rescued you from a laptop-less emergency, or just made coding on your phone feel unfairly cool, you can help restore the maintainer's momo budget:
-
-[![Buy Me a Momo](https://img.shields.io/badge/Buy%20Me%20a%20Momo-%F0%9F%A5%9F%20buymemomo.com%2Fantigem-FF6B8A?style=for-the-badge)](https://buymeacoffee.com/yigitbaba9r)
-
-**Broke too?** Totally fair. Starring the repo, telling a friend about Antigrav, or reporting a bug helps just as much — no momos were harmed in this decision.
-
-## Disclaimer
-
-Antigrav is an independent project. It is not affiliated with, endorsed by or sponsored by Google, Anthropic, OpenAI, OpenCode, DeepSeek or any other AI provider. Antigravity, Claude, Claude Code, Codex, DeepSeek and other product names are trademarks of their owners and are used here only to say which tools the app works with.
-
-Antigrav does not include these tools. You install each one from its official source and sign in with that tool's own login, and the app gives you an interface on top of it. Your use of each tool and account is covered by that provider's own terms, the same as when you use the tool from a terminal.
-
-Antigrav is free software, provided as is, without warranty, as described in the [license](LICENSE).
 
 ## License
 
-Copyright (C) 2026 Santosh Kurmi. Licensed under the [GNU General Public License v3.0](LICENSE) or any later version.
+This project is licensed under the **GNU General Public License v3.0 (GPLv3)**. See [LICENSE](LICENSE) for full details.
